@@ -124,11 +124,22 @@ O mapa está configurado em `src/App.tsx` na seção de contato. Edite o endere�
 - **Endereço:** Rua Professora Etelvina Faro, 233 - Teixeiras - 36033-150 - Juiz de Fora - MG
 - **Instagram:** @marcenariazonasuljfmg
 
-## 📄 Licença
+
 
 Este projeto é privado e de uso exclusivo da Marcenaria Zona Sul JF.
 
-## 👨‍💻 Desenvolvimento
+---
+
+🛠️ **Software desenvolvido por Daniel Barbieri**  
+Engenheiro de Software | Full Stack Developer  
+
+Código construído com foco em eficiência, organização, escalabilidade e boas práticas de desenvolvimento.
+
+🌐 GitHub: https://github.com/DanielBarbieri21  
+💼 LinkedIn: https://www.linkedin.com/in/daniel-barbieri-4990462a/
+
+---
+
 
 Para contribuir ou fazer alterações:
 
